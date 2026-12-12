@@ -1,1 +1,40 @@
+# Dependencies
 node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# npm cache
+.npm/
+
+# Vite cache
+.vite/
+
+# Testing
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local files
+*.local
