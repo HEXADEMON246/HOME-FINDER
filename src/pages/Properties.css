@@ -1,0 +1,142 @@
+.properties-page {
+  background: var(--color-background);
+  min-height: 70vh;
+}
+
+.properties-hero {
+  background: var(--color-white);
+  padding: 60px 0 40px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.properties-hero .section-header {
+  margin-bottom: 0;
+}
+
+.properties-content {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  padding: 40px 0 80px;
+}
+
+.properties-sidebar {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 24px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.sidebar-header h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.reset-btn {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.filter-group {
+  margin-bottom: 18px;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--color-text);
+}
+
+.filter-group .input-with-icon {
+  position: relative;
+}
+
+.filter-group .input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+}
+
+.filter-group .input-with-icon .form-control {
+  padding-left: 38px;
+}
+
+.properties-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: var(--color-text-light);
+}
+
+.clear-filters {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 80px 20px;
+  background: var(--color-white);
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+}
+
+.no-results h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.no-results p {
+  color: var(--color-text-light);
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1000px) {
+  .properties-content {
+    grid-template-columns: 1fr;
+  }
+
+  .properties-sidebar {
+    position: static;
+  }
+
+  .properties-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .properties-grid {
+    grid-template-columns: 1fr;
+  }
+}

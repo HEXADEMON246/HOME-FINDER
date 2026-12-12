@@ -1,0 +1,29 @@
+.section-header {
+  margin-bottom: 48px;
+}
+
+.section-header--center {
+  text-align: center;
+}
+
+.section-header--center .section-desc {
+  margin-inline: auto;
+}
+
+.section-header--left {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.section-header--left .section-header-content {
+  flex: 1;
+}
+
+@media (max-width: 640px) {
+  .section-header--left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
